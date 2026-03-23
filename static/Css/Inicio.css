@@ -1,0 +1,12 @@
+.content {
+  margin-left: 200px;
+  margin-top: 50px;
+  padding: 20px;
+  background-color: white;
+  min-height: calc(100vh - 50px);
+  box-sizing: border-box;
+}
+
+.r8{
+  width: 50%;
+}
